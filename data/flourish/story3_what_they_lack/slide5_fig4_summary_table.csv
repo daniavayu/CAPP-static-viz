@@ -1,0 +1,13 @@
+indicator,group,percentage
+Offline (internet),Poorest 10%,74.0
+Offline (internet),Second-poorest 10%,33.4
+Offline (internet),Other 80%,6.0
+No electricity,Poorest 10%,30.6
+No electricity,Second-poorest 10%,7.7
+No electricity,Other 80%,1.2
+No basic sanitation,Poorest 10%,66.3
+No basic sanitation,Second-poorest 10%,29.8
+No basic sanitation,Other 80%,5.3
+Fragile / conflict-affected,Poorest 10%,55.8
+Fragile / conflict-affected,Second-poorest 10%,28.1
+Fragile / conflict-affected,Other 80%,6.4
