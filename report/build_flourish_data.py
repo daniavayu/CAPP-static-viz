@@ -4,8 +4,8 @@ Run from anywhere:  .venv/bin/python report/build_flourish_data.py
 Same deciles method as build_figures.py. Output: data/flourish/<story>/
 
 One CSV per distinct dataset; slides that show the same data reuse the same file.
-  story1_falling_behind/        Figure 1 (slides 1-3), Figure 2 (slides 4-5)
-  story2_who_is_at_the_bottom/  Figure 3 (slide 1 regions, slide 2 China split, slide 3 Sub-Saharan Africa split, slide 4 top-15 countries by share)
+  story1_falling_behind/        Figure 1 (story, 3 slides) and Figure 2 (growth by decile)
+  story2_who_is_at_the_bottom/  Figure 3 (slide 1 regions, slide 2 China split, slide 3 Sub-Saharan Africa split, slide 4 countries where most people are in the poorest 10%)
   story3_what_they_lack/        Figure 4 (one file per slide)
 """
 import json
@@ -23,7 +23,8 @@ S3 = OUT / 'story3_what_they_lack'
 for p in (S1, S2, S3):
     p.mkdir(parents=True, exist_ok=True)
 DIST = ROOT / 'GlobalDist1000bins_1990_2026_20260922_2021_01_02_PROD.csv'
-LAST_YEAR = 2025
+LAST_YEAR = 2026          # latest year in the PIP file (a nowcast, like 2025)
+BASE_YEAR = LAST_YEAR - 10  # growth is measured over one decade
 
 dist = pd.read_csv(DIST, usecols=['year', 'code', 'region_name', 'welf', 'pop'])
 dist = dist[dist['year'].between(1990, LAST_YEAR)]
@@ -56,17 +57,23 @@ fig1.columns = [DEC_LABEL[d] for d in fig1.columns]
 fig1 = fig1.reset_index()
 D1C, D10C = DEC_LABEL[1], DEC_LABEL[10]
 fig1.to_csv(S1 / 'fig1_income_share_by_decile.csv', index=False)
+fig1[['year', D1C]].to_csv(S1 / 'fig1_D1_only.csv', index=False)
+fig1[['year', D1C, D10C]].to_csv(S1 / 'fig1_D1_vs_D10.csv', index=False)
 
 means = dy.pivot(index='year', columns='decile', values='mean_welf')
+B, L = BASE_YEAR, LAST_YEAR
 fig2 = pd.DataFrame({
     'decile': [f'D{d}' for d in range(1, 11)],
     'color_group': ['Poorest 10%', 'Second-poorest 10%'] + ['Other deciles'] * 8,
-    'mean_daily_income_2015': means.loc[2015].round(2).values,
-    'mean_daily_income_2025': means.loc[2025].round(2).values,
-    'growth_2015_2025_pct': (100 * (means.loc[2025] / means.loc[2015] - 1)).round(1).values,
+    f'mean_daily_income_{B}': means.loc[B].round(2).values,
+    f'mean_daily_income_{L}': means.loc[L].round(2).values,
+    f'growth_{B}_{L}_pct': (100 * (means.loc[L] / means.loc[B] - 1)).round(1).values,
 })
 fig2.to_csv(S1 / 'fig2_growth_by_decile.csv', index=False)
-fig2.head(1).to_csv(S1 / 'fig2_growth_D1_only_optional.csv', index=False)
+# D1 only (other deciles left blank so all ten stay on the axis)
+d1_only = fig2.copy()
+d1_only.loc[1:, d1_only.columns[2:]] = np.nan
+d1_only.to_csv(S1 / 'fig2_D1_only.csv', index=False)
 
 # ---- Story 2: Figure 3, who is in D1 and where ------------------------------------------
 names_raw = requests.get('https://api.worldbank.org/v2/country',
@@ -81,10 +88,10 @@ REGION = {
     'South Asia': 'South Asia',
     'East Asia & Pacific': 'East Asia & Pacific',
 }
-d1_2025 = DECILES[LAST_YEAR].query('decile == 1')
-ssa_top = (d1_2025[d1_2025['region_name'].eq('Sub-Saharan Africa')]
+d1_last = DECILES[LAST_YEAR].query('decile == 1')
+ssa_top = (d1_last[d1_last['region_name'].eq('Sub-Saharan Africa')]
            .groupby('code')['pop'].sum().sort_values(ascending=False).head(3).index.tolist())
-print('Top SSA countries in D1, 2025:', ssa_top)
+print(f'Top SSA countries in D1, {LAST_YEAR}:', ssa_top)
 SSA_NAMES = [NAMES[c] for c in ssa_top]
 
 
@@ -134,22 +141,22 @@ ssa_split['East Asia & Pacific'] = regions['East Asia & Pacific']
 ssa_split['Rest of the world'] = wide['Rest of the world']
 ssa_split.reset_index().to_csv(S2 / 'fig3_d1_regions_ssa_split.csv', index=False)
 
-b25 = DECILES[LAST_YEAR]
-c = (b25.assign(in_d1=b25['decile'].eq(1) * b25['pop'])
+b_last = DECILES[LAST_YEAR]
+c = (b_last.assign(in_d1=b_last['decile'].eq(1) * b_last['pop'])
      .groupby('code').agg(in_d1=('in_d1', 'sum'), pop=('pop', 'sum'), region=('region_name', 'first')))
 c['country'] = NAMES
 c['Share of country population in poorest 10% (%)'] = (100 * c['in_d1'] / c['pop']).round(1)
 c['People in poorest 10% (millions)'] = c['in_d1'].round(1)
 c = c[c['in_d1'].gt(0)]
 cols = ['country', 'region', 'Share of country population in poorest 10% (%)', 'People in poorest 10% (millions)']
-# Top 15 countries by share of the population in the global poorest 10% (same ranking as the blog's original Figure 3).
+# Countries where more than half of the population is in the global poorest 10%, latest year.
 SHARE = 'Share of country population in poorest 10% (%)'
-top = c.sort_values(SHARE, ascending=False).head(15)
+top = c[c[SHARE].gt(50)].sort_values(SHARE, ascending=False)
 bars = top[['country']].copy()
 bars['Share of population in the global poorest 10% (%)'] = top[SHARE]
 bars['People in poorest 10% (millions)'] = top['People in poorest 10% (millions)']
 bars['region'] = top['region']
-bars.to_csv(S2 / 'fig3_top15_countries_by_share.csv', index=False)
+bars.to_csv(S2 / 'fig3_countries_majority_in_d1.csv', index=False)
 
 # ---- Story 3: Figure 4, services and fragility (numbers.json, same as the blog) ----------
 nums = json.loads((ROOT / 'report' / 'figures' / 'numbers.json').read_text())['services']

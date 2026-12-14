@@ -1,5 +1,5 @@
-decile,color_group,mean_daily_income_2015,mean_daily_income_2025,growth_2015_2025_pct
-D1,Poorest 10%,1.88,1.96,4.1
+decile,color_group,mean_daily_income_2016,mean_daily_income_2026,growth_2016_2026_pct
+D1,Poorest 10%,1.9,1.97,3.7
 D2,Second-poorest 10%,,,
 D3,Other deciles,,,
 D4,Other deciles,,,

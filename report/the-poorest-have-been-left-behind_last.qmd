@@ -1,0 +1,47 @@
+---
+title: "The world's poorest have been forgotten"
+format: html
+---
+
+Who doesn’t love to talk about the super-rich. Public debate and economic research have focused on the extraordinary accumulation of income and wealth at the top. From the Forbes Billionaires List to the share of income going to the richest 1%, the spotlight shines brightly at the top. 
+
+That attention is warranted. When the rich hold a disproportionate share of total income, it can lead to greater political influence, less social mobility and weaker social cohesion and institutional trust. But the rich’s income tells us little about how poor and vulnerable households are doing.
+
+What if we flipped the lens? This blog looks at the bottom of the global income distribution: the poorest 10% of the world’s population — a position occupied by roughly 820 million people in 2025.
+
+## The bottom decile is falling behind
+
+In a perfectly equal world, the bottom 10% would hold 10% of global income. In reality, they hold less than 1%. Their share rose slowly for 25 years, from 0.70% in 1990 to a peak of 1.04% in 2014. Since then, it has slipped back to 0.89% today. At the same time, the middle groups kept gaining share, while the income share held by the richest decile has been declining since around 2000, they still hold roughly half of the total global income.
+
+![](figures/fig1_income_share_by_decile.png){width=100%}
+
+It matters where one looks. If you measure inequality by the top 10%’s share, the world looks more equal today than a decade ago. However, if you focus on the very poorest, that story flips.
+
+A shrinking share doesn’t necessarily mean stagnation. The bottom decile could still be growing fast if everyone else were growing even faster. But that’s not what has happened. 
+
+Over the past decade, incomes for the bottom decile have barely budged, rising just 4% in total. For almost all deciles, incomes rose by a quarter. This is also the case for the second-poorest decile, whose incomes grew about five times faster than the poorest.
+
+![](figures/fig2_growth_by_decile.png){width=100%}
+
+## Who is at the bottom
+
+The reason becomes clear when we look at who is in the bottom 10%. In 1990, almost two-thirds lived in East Asia, and China alone made up more than half. As China, and then India, grew rapidly, hundreds of millions of people climbed out of the bottom. India contributed about a fifth in the early 2010s but now contributes just 3%. Today, over 2 in 3 people in the bottom decile live in Sub-Saharan Africa. Even within the continent, the poor are clustered in a handful of countries including South Sudan, the Democratic Republic of Congo, Madagascar, and Niger.
+
+![](figures/fig2b_d1_regions.png){width=100%}
+
+![](figures/fig3_d1_countries.png){width=90%}
+
+## What the poor lack
+
+These countries often share a similar profile: weak governments, recurring conflict, economies built on subsistence farming, and limited basic infrastructure. A few things in the past decade have compounded their lack of growth, including the COVID-19 pandemic, inflationary shocks due to conflicts, slower pace of digital and infrastructure adoption, and mounting debt.
+
+To see how these factors increasingly define the bottom decile, let’s see how many live in a country where most people lack a given service.
+
+Internet use shows the clearest gap. In 2000, almost everyone lived in a country where the majority were offline. Today, 74% of the bottom decile are still offline, compared with 33% of the second-poorest decile and under 10% of the rest. Electricity has also stalled: since 2000, the share of the bottom decile living in countries where most people lack power has only fallen from 39% to 31%, while for the second-poorest decile it dropped from 22% to 8%. Basic sanitation has actually gotten worse: 66% of the bottom decile now live in a country where most people lack basic sanitation, up from 47% in 2000. At the same time, that share fell from 56% to 30% for the second-poorest decile and from 37% to 5% for everyone else. Fragility follows the same pattern: 56% of the bottom decile now live in a fragile or conflict-affected state, up from 24% in 2000, compared with 28% of the second-poorest decile and 6% of everyone else. On all four measures, the bottom 10% is increasingly on its own.
+
+![](figures/fig4_services_before_today.png){width=100%}
+
+## What it means
+
+Regardless of what happens to the top, the more immediate risk is that the poorest is left at the station, with little access to basic services. Looking at inequality from the bottom makes that risk impossible to miss, and points to where attention is most needed: fragile states, basic infrastructure, and the shocks that keep the poorest from climbing out.
+

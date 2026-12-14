@@ -1,7 +1,7 @@
 # Story 2 - Who is at the bottom (4 slides)
 
 Flourish takes one dataset per visualization: build each slide as its own visualization (upload the CSV named for that slide), then add the 4 slides to one Story in this order. (Slide 3 is optional: delete it if it isn't wanted, the rest still works.)
-Footer / source on every slide: "Source: World Bank Poverty and Inequality Platform (PIP), 2021 PPP. 2025 is an estimate."
+Footer / source on every slide: "Source: World Bank Poverty and Inequality Platform (PIP), 2021 PPP. 2025 and 2026 are nowcasts."
 
 Slides 1, 2 and 3 are the same chart: each one splits a single block (slide 2: East Asia into China and the rest; slide 3: Sub-Saharan Africa into its biggest countries) and leaves the others as in slide 1. Keep the colours of the unchanged blocks identical so the block that splits is easy to follow.
 
@@ -10,7 +10,7 @@ Slides 1, 2 and 3 are the same chart: each one splits a single block (slide 2: E
 - Colours: Sub-Saharan Africa `#2370cd`, Middle East, N. Africa, Afghanistan & Pakistan `#f2a600`, South Asia `#f47230`, East Asia & Pacific `#6a4ce2`, Rest of the world `#bdbdbd`.
 - X axis title: `Year`. Y axis title: `Share of the poorest 10% (%)` (0% to 100%). Legend on; direct labels at the right edge if possible.
 - Title: The poorest tenth has moved from East Asia to Sub-Saharan Africa
-- Text: In 1990 almost two-thirds lived in East Asia. Today over 2 in 3 live in Sub-Saharan Africa (71%).
+- Text: In 1990 almost two-thirds lived in East Asia. Today over 2 in 3 live in Sub-Saharan Africa (72%).
 
 ## Slide 2 - `fig3_d1_regions_china_split.csv`  (Figure 3, East Asia split)
 - Same chart and axes as slide 1. Series in file order: Sub-Saharan Africa, Middle East N. Africa Afghanistan & Pakistan, South Asia, East Asia & Pacific (excl. China), China, Rest of the world.
@@ -26,10 +26,9 @@ Slides 1, 2 and 3 are the same chart: each one splits a single block (slide 2: E
 - Title: Within Africa, the poorest are clustered in a few countries
 - Text: Nigeria, the DR Congo and Ethiopia alone account for more than a quarter of the bottom decile.
 
-## Slide 4 - `fig3_top15_countries_by_share.csv`  (Figure 3, countries; same ranking as the blog's original Figure 3)
-- Chart: horizontal bars, one series. Labels = `country`. Value = `Share of population in the global poorest 10% (%)`. Rows are already sorted largest first (keep the data order).
-- Colour: one colour for all bars, blue `#34A7F2`. No legend needed (single series).
+## Slide 4 - `fig3_countries_majority_in_d1.csv`  (Figure 3, countries)
+- Countries where more than half of the population is in the global poorest 10% in 2026 (13 countries). Rows are sorted largest first (keep the data order).
+- Chart: horizontal bars, one series. Labels = `country`. Value = `Share of population in the global poorest 10% (%)`. One colour for all bars, blue `#34A7F2`. No legend.
 - X axis 0 to 100. X axis title: `Share of population in the global poorest 10% (%)`. Y axis title: `Country`. Value labels at the bar ends, no decimals.
-- Popups (Info for custom popups): `People in poorest 10% (millions)` and `region`.
-- Title: The poor are clustered in a handful of countries
-- Text: Share of each country's population in the global poorest 10%, 2025. Top 15 countries.
+- Popups: `People in poorest 10% (millions)` and `region`.
+- Text: More than half of the population in these countries belongs to the poorest decile.
