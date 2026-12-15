@@ -29,13 +29,13 @@ format:
 </style>
 <header class="blog-header">
   <h1 class="blog-title">The world&rsquo;s poorest are barely making progress</h1>
-  <div class="blog-byline">Nishant Yonzan<span class="sep">, </span>Daniel Gerszon <span class="sep">&amp;</span> Daniela Avayu <span class="date">&nbsp;|&nbsp; December 2026</span></div>
+  <div class="blog-byline">Daniela Avayu<span class="sep">, </span>Daniel Gerszon <span class="sep">&amp;</span> Nishant Yonzan <span class="date">&nbsp;|&nbsp; December 2026</span></div>
 </header>
 ```
 :::
 
 ::: {.content-visible unless-format="html"}
-*Nishant Yonzan, Daniel Gerszon & Daniela Avayu | December 2026*
+*Daniela Avayu, Daniel Gerszon & Nishant Yonzan | December 2026*
 :::
 
 Who does not love to talk about the super-rich. Public debate and economic research have focused on the extraordinary accumulation of income and wealth at the top. From the Forbes Billionaires List to the share of income going to the richest 1%, the spotlight shines brightly at the top.
