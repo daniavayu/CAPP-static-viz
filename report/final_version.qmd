@@ -2,7 +2,7 @@
 title: "The world's poorest are barely making progress"
 format:
   html:
-    embed-resources: false
+    embed-resources: true
     format-links: false
   typst:
     papersize: us-letter
@@ -26,7 +26,7 @@ It matters where one looks. If you measure inequality by looking at the income s
 
 ::: {.content-visible when-format="html"}
 ```{=html}
-<div class="flourish-embed flourish-chart" data-src="story/3877233?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877233/thumbnail" width="100%" alt="visualization" /></noscript></div>
+<div class="flourish-embed flourish-chart" data-src="story/3877233?392917"><script data-external="1" src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877233/thumbnail" width="100%" alt="visualization" /></noscript></div>
 ```
 :::
 
@@ -40,7 +40,7 @@ Over the past decade, incomes for the bottom decile have barely budged, rising j
 
 ::: {.content-visible when-format="html"}
 ```{=html}
-<div class="flourish-embed flourish-chart" data-src="visualisation/31163543?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31163543/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+<div class="flourish-embed flourish-chart" data-src="visualisation/31163543?392917"><script data-external="1" src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31163543/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
 ```
 :::
 
@@ -54,7 +54,7 @@ The reason becomes clear when we look at the composition of the bottom 10%. In 1
 
 ::: {.content-visible when-format="html"}
 ```{=html}
-<div class="flourish-embed flourish-chart" data-src="story/3877350?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877350/thumbnail" width="100%" alt="visualization" /></noscript></div>
+<div class="flourish-embed flourish-chart" data-src="story/3877350?392917"><script data-external="1" src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877350/thumbnail" width="100%" alt="visualization" /></noscript></div>
 ```
 :::
 
@@ -70,7 +70,7 @@ To see how these factors increasingly define the bottom 10%, we ask the same que
 
 ::: {.content-visible when-format="html"}
 ```{=html}
-<div class="flourish-embed flourish-chart" data-src="story/3877570?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877570/thumbnail" width="100%" alt="visualization" /></noscript></div>
+<div class="flourish-embed flourish-chart" data-src="story/3877570?392917"><script data-external="1" src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877570/thumbnail" width="100%" alt="visualization" /></noscript></div>
 ```
 :::
 
