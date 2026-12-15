@@ -1,0 +1,83 @@
+---
+title: "The world's poorest are barely making progress"
+format:
+  html:
+    embed-resources: false
+    format-links: false
+  typst:
+    papersize: us-letter
+    margin:
+      x: 1in
+      y: 0.9in
+    fontsize: 11pt
+    template-partials:
+      - typst-template.typ
+---
+
+Who does not love to talk about the super-rich. Public debate and economic research have focused on the extraordinary accumulation of income and wealth at the top. From the Forbes Billionaires List to the share of income going to the richest 1%, the spotlight shines brightly at the top.
+
+That attention is warranted. When the rich hold a disproportionate share of total income, it can lead to greater political influence, less social mobility, weaker social cohesion, and institutional trust. But the income of the rich tells us little about how poor and vulnerable households are doing.
+
+What if we flipped the lens? This blog looks at the bottom of the global income distribution: the poorest 10% of the world's population — a position occupied by roughly 830 million people in 2026.
+
+## The bottom decile is falling behind
+
+It matters where one looks. If you measure inequality by looking at the income share of the richest decile, the world looks slightly more equal today than a decade ago. However, if you focus on the very poorest decile, that story flips.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div class="flourish-embed flourish-chart" data-src="story/3877233?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877233/thumbnail" width="100%" alt="visualization" /></noscript></div>
+```
+:::
+
+::: {.content-visible unless-format="html"}
+**Figure 1:** <https://public.flourish.studio/story/3877233/>
+:::
+
+A shrinking share doesn't necessarily mean stagnation. The bottom decile could still be growing fast if everyone else were growing even faster. But that's not what has happened.
+
+Over the past decade, incomes for the bottom decile have barely budged, rising just 4% in total. For most other deciles, income rose by roughly a quarter. For comparison, the second-poorest decile gained 19%, about five times more growth than the poorest decile.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div class="flourish-embed flourish-chart" data-src="visualisation/31163543?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31163543/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+```
+:::
+
+::: {.content-visible unless-format="html"}
+**Figure 2: Income growth over the last decade across deciles:** <https://public.flourish.studio/visualisation/31163543/>
+:::
+
+## Who is at the bottom
+
+The reason becomes clear when we look at the composition of the bottom 10%. In 1990, East Asia contributed almost two-thirds, and China alone made up more than half. As China, and then India, grew rapidly, hundreds of millions of people climbed out of the bottom. India contributed about 20% in the early 2010s but now contributes just 3%. Today, over 2 in 3 people in the bottom decile live in Sub-Saharan Africa. Even within the continent, the poor are clustered in a handful of countries including Nigeria, the Democratic Republic of Congo, and Ethiopia.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div class="flourish-embed flourish-chart" data-src="story/3877350?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877350/thumbnail" width="100%" alt="visualization" /></noscript></div>
+```
+:::
+
+::: {.content-visible unless-format="html"}
+**Figure 3:** <https://public.flourish.studio/story/3877350/>
+:::
+
+## What the poor lack
+
+These countries often share a similar profile: weak governments, recurring conflict, economies built on subsistence farming, and limited basic infrastructure. A few things in the past decade have compounded their lack of growth, including the COVID-19 pandemic, inflationary shocks due to conflicts, slower pace of digital and infrastructure adoption, and mounting debt.
+
+To see how these factors increasingly define the bottom 10%, we ask the same question at two points in time: what share of the people in the bottom 10% live in a country where most people lack a given service? A country counts as lacking a service when fewer than half of its people have it, so these figures describe where people live, not whether each person has access. On every measure, the bottom 10% did worst: it either improved far less than everyone else or regressed.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<div class="flourish-embed flourish-chart" data-src="story/3877570?392917"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3877570/thumbnail" width="100%" alt="visualization" /></noscript></div>
+```
+:::
+
+::: {.content-visible unless-format="html"}
+**Figure 4:** <https://public.flourish.studio/story/3877570/>
+:::
+
+## What it means
+
+Regardless of what happens to the top, the more immediate risk is that the poorest are left at the station. The poorest also lack access to basic services. Looking at inequality from the bottom makes that risk impossible to miss, and points to where attention is most needed: stopping conflicts, improving access to basic infrastructure, and helping the poor cope with shocks that keep them from climbing out.
