@@ -14,6 +14,30 @@ format:
       - typst-template.typ
 ---
 
+::: {.content-visible when-format="html"}
+```{=html}
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600&family=Open+Sans:wght@600&display=swap");
+#title-block-header { display: none; }
+.blog-header { margin: 1.5rem 0 2.25rem; }
+.blog-title { font-family: "Nunito", "Helvetica Neue", Arial, sans-serif; font-weight: 400;
+  font-size: 2.6rem; line-height: 1.25; color: #333333; margin: 0 0 0.9rem; border: none; }
+.blog-byline { font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif; font-weight: 600;
+  font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.01em; color: #4472b4; }
+.blog-byline .sep { color: #777777; }
+.blog-byline .date { color: #777777; }
+</style>
+<header class="blog-header">
+  <h1 class="blog-title">The world&rsquo;s poorest are barely making progress</h1>
+  <div class="blog-byline">Nishant Yonzan<span class="sep">, </span>Daniel Gerszon <span class="sep">&amp;</span> Daniela Avayu <span class="date">&nbsp;|&nbsp; December 2026</span></div>
+</header>
+```
+:::
+
+::: {.content-visible unless-format="html"}
+*Nishant Yonzan, Daniel Gerszon & Daniela Avayu | December 2026*
+:::
+
 Who does not love to talk about the super-rich. Public debate and economic research have focused on the extraordinary accumulation of income and wealth at the top. From the Forbes Billionaires List to the share of income going to the richest 1%, the spotlight shines brightly at the top.
 
 That attention is warranted. When the rich hold a disproportionate share of total income, it can lead to greater political influence, less social mobility, weaker social cohesion, and institutional trust. But the income of the rich tells us little about how poor and vulnerable households are doing.
